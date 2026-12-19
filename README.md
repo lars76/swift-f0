@@ -270,6 +270,18 @@ The paper describes the first version of SwiftF0 (0.1.x). Version 0.2.0 replaced
 }
 ```
 
-## License
+## License and commercial use
 
-MIT, see [LICENSE](https://github.com/lars76/swift-f0/blob/main/LICENSE).
+The code and the trained weights (`model.onnx`) of every version are released under MIT, see
+[LICENSE](https://github.com/lars76/swift-f0/blob/main/LICENSE). You may use them in commercial
+products, including converted to other formats such as Core ML. No separate license exists or is
+needed. A credit is appreciated. As the MIT license states, the weights are provided as is,
+without any warranty, including any warranty that their use does not infringe the rights of third
+parties.
+
+MIT covers only my own work. Part of the training data does not allow commercial use, and I hold
+no license from its owners. Whether trained weights inherit the terms of their training data is
+unsettled law. SwiftF0 outputs only a pitch and a confidence and cannot reproduce any training
+audio. This is not legal advice. Whether this matters for your product is your decision. To avoid
+the question, retrain without the non-commercial sources using the
+[training code](https://github.com/lars76/swift-f0-training).
